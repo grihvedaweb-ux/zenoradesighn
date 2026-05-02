@@ -1,0 +1,14 @@
+{
+  "name": "zenora-design-static-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium static interior design website for Zenora Design.",
+  "scripts": {
+    "dev": "serve zenora-design",
+    "start": "serve zenora-design",
+    "build": "node -e \"console.log('Static site ready: publish the zenora-design directory.')\""
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
